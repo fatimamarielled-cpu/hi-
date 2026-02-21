@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Story</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Pixel font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="terminal">
+
+    <!-- IMAGE -->
+    <img id="sceneImage" class="cat" src="cat.jpg" alt="Scene">
+
+    <!-- TYPING TEXT (TEXT ONLY) -->
+    <p id="typing"></p>
+
+    <!-- INTERACTIVE UI (movies / summary go here) -->
+    <div id="interactiveArea"></div>
+
+    <!-- NEXT BUTTON -->
+    <button id="nextBtn">NEXT</button>
+
+    <!-- OPTION A / B -->
+    <div id="choiceButtons">
+      <button id="choiceA">YES</button>
+      <button id="choiceB">NO</button>
+    </div>
+
+  </div>
+
+  <!-- GENRE CHECKLIST (HIDDEN INITIALLY) -->
+  <div id="genreChecklist">
+    <p>CHOOSE YOUR GENRES:</p>
+
+    <label><input type="checkbox" value="romance"> Romance / Romcom</label><br>
+    <label><input type="checkbox" value="horror"> Horror</label><br>
+    <label><input type="checkbox" value="mystery"> Mystery / Thriller</label><br>
+    <label><input type="checkbox" value="fantasy"> Fantasy</label><br>
+    <label><input type="checkbox" value="animated"> Animated</label><br>
+
+    <button id="confirmGenres">CONFIRM</button>
+  </div>
+
+  <!-- POPUP -->
+  <div id="popup" style="display:none;">
+    <div class="popup-content">
+      <p>
+        WHEN: <br>
+        WHERE: video call:P <br>
+        WHAT WE WILL DO: Lantern Rite (pls update ur genshin beforehand matagal po iyang laptop mo) for 1 hour and movieieiei (this doesnt have to be today if ayaw mooo , we can do it another time:33)!!
+      </p>
+      <button id="closePopup" type="button">OK</button>
+    </div>
+  </div>
+
+  <!-- SCRIPT MUST BE LAST -->
+  <script src="script.js"></script>
+</body>
+</html>
